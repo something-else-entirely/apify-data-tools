@@ -38,8 +38,8 @@ Raise the cap with `MAX_CHARGE_USD=2` for bigger inputs.
 | [European Universities](https://apify.com/somethingelseenirely/european-universities) | Every university in Europe with city, coordinates, students, networks and research IDs | $0.002 per institution | [universities.py](examples/universities.py) |
 | [Sports Venues](https://apify.com/somethingelseenirely/sports-venues) | Stadiums and arenas with capacity, coordinates and home teams | $0.002 per venue | [sports.py](examples/sports.py) |
 | [Sports Event Host Calendar](https://apify.com/somethingelseenirely/sports-event-host-calendar) | Where and when World Cups, Olympics and world championships are held | $0.001 per event | [sports.py](examples/sports.py) |
-| [AI Visibility Tracker](https://apify.com/somethingelseenirely/ai-visibility-tracker) | Whether Claude, OpenAI and Perplexity mention your brand for the prompts your customers ask | $0.05 per check | — |
-| [Google Sheets Export](https://apify.com/somethingelseenirely/google-sheets-export) | Any Apify dataset into your own Google Sheet, on your own quota | $0.00005 per row | — |
+| [AI Visibility Tracker](https://apify.com/somethingelseenirely/ai-visibility-tracker) | Whether Claude, OpenAI and Perplexity mention your brand for the prompts your customers ask | $0.05 per check | n/a |
+| [Google Sheets Export](https://apify.com/somethingelseenirely/google-sheets-export) | Any Apify dataset into your own Google Sheet, on your own quota | $0.00005 per row | n/a |
 
 Prices are Apify's pay-per-event prices at the time of writing; paid Apify plans get 10-30% off on all
 but the AI visibility tracker. The Store pages have the current prices and every output field.
