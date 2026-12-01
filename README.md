@@ -19,6 +19,10 @@ python examples/domain_rank.py
 Each example runs one tool on a small sample input and prints the rows. Change the input in the
 script to your own list. A free Apify account is enough to try them.
 
+The examples call each tool by its permanent Apify ID (listed in [examples/_common.py](examples/_common.py)),
+so a look-alike account name can never stand in for it, and every run is capped at $0.25 of charges.
+Raise the cap with `MAX_CHARGE_USD=2` for bigger inputs.
+
 ## The tools
 
 | Tool | What you get | Price | Example |
