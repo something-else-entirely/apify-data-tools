@@ -1,4 +1,4 @@
-"""On-page SEO audit: crawl a site and list each page's score and issues."""
+"""SEO audit and broken link checker: crawl a site and list each page's score and issues."""
 from _common import run
 
 rows = run("on-page-seo-audit", {"startUrls": ["https://www.python.org/"], "maxPagesPerSite": 10})
